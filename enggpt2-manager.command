@@ -6,6 +6,12 @@ set -e
 # EngGPT2-16B-A3B MLX + Open WebUI manager for macOS
 # ============================================================
 #
+# Author: Roberto Bissanti <roberto.bissanti@gmail.com>
+# Created: 2026-04-27
+# Copyright (C) 2026 Roberto Bissanti
+# License: GNU General Public License v2.0 only (GPL-2.0-only)
+# SPDX-License-Identifier: GPL-2.0-only
+#
 # Usage:
 #   ./enggpt2-manager.command --install
 #   ./enggpt2-manager.command --install --model 4bit
@@ -618,6 +624,18 @@ create_readme() {
 
   cat > "$README_FILE" <<EOF
 # EngGPT2 MLX + Open WebUI Manager
+
+## Autore e licenza
+
+Autore: Roberto Bissanti
+
+Email: roberto.bissanti@gmail.com
+
+Data di creazione: 2026-04-27
+
+Licenza: GNU General Public License v2.0 only (GPL-2.0-only)
+
+Copyright (C) 2026 Roberto Bissanti
 
 Questo pacchetto contiene uno script macOS per installare e avviare **EngGPT2-16B-A3B** in formato MLX con:
 

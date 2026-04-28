@@ -1,5 +1,17 @@
 # EngGPT2 MLX OpenWebUI Manager
 
+## Autore e licenza
+
+Autore: Roberto Bissanti
+
+Email: roberto.bissanti@gmail.com
+
+Data di creazione: 2026-04-27
+
+Licenza: GNU General Public License v2.0 only (GPL-2.0-only)
+
+Copyright (C) 2026 Roberto Bissanti
+
 Questo pacchetto contiene uno script macOS per installare e avviare **EngGPT2-16B-A3B** con:
 
 - fork patched di `mlx-lm` con supporto `enggpt_moe`
